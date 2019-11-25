@@ -13,4 +13,5 @@ O banco de dados escolhido para este projeto é o MongoDB. Para o início deste 
 * text : String que identifica o texto do tweet
 * retweet_from : ObjectId que identifica o tweet a qual o novo tweet foi criado
 * likes : Array de ObjectId que identifica os usuários que curtiram o tweet específico
+* date_created : Data de criação do tweet
 
